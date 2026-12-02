@@ -45,7 +45,7 @@
     <hpi.compatibleSinceVersion>3.55</hpi.compatibleSinceVersion>
     <maven-hpi-plugin.disabledTestInjection>true</maven-hpi-plugin.disabledTestInjection>
 
-    <jackson.version>2.17.1</jackson.version>
+    <jackson.version>2.18.11</jackson.version>
     <dsm.version>4.29.2426</dsm.version>
     <assert.version>3.11.1</assert.version>
     <bom.version>3135.v6d6c1f6b_3572</bom.version>
