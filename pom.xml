@@ -47,7 +47,7 @@
 
     <jackson.version>2.17.1</jackson.version>
     <dsm.version>4.29.2426</dsm.version>
-    <assert.version>3.11.1</assert.version>
+    <assert.version>3.27.7</assert.version>
     <bom.version>3135.v6d6c1f6b_3572</bom.version>
     <workflow.version>2.5</workflow.version>
   </properties>
